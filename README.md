@@ -36,8 +36,8 @@
 <a href="https://github.com/doshino/doshino-bot">
   <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=doshino&repo=doshino-bot&theme=transparent" />
 </a>
-<a href="https://github.com/doshino/RadiantColors">
-  <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=doshino&repo=RadiantColors&theme=transparent" />
+<a href="https://github.com/doshino/BANGPad">
+  <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=doshino&repo=BANGPad&theme=transparent" />
 </a>
 
 <br />
